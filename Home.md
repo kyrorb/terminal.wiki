@@ -11,7 +11,7 @@ We're a simplified, elegant solution to a problem that has existed for a **loooo
 --
 
 Terminal will come with a ***lot*** of features! Some of the ones promised at **launch** are:
-1. **Predictive** user entry (takes **4** characters to predict who you're moderating)
+1. **Predictive** User Entry (takes **4** characters to predict who you're moderating)
 2. Kick, Freeze, Warn and Teleport Commands
 3. Bring, Kill, Heal and Speed Commands
 4. Server Setting Commands (such as shutdown and server-lock)
